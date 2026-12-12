@@ -16,6 +16,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Sanity check of the login secrets. Prints only lengths and yes/no checks, never the values.
+      - name: Check FTP secrets are set
+        env:
+          S: ${{ secrets.FTP_SERVER }}
+          U: ${{ secrets.FTP_USERNAME }}
+          P: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          trim() { printf '%s' "$1" | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//'; }
+          for n in S U P; do
+            v="${!n}"; t="$(trim "$v")"
+            echo "$n: length ${#v}, has spaces/newlines at the ends: $([ "$v" = "$t" ] && echo no || echo YES)"
+          done
+          echo "Username contains @: $(case "$U" in *@*) echo yes;; *) echo no;; esac)"
+
       # Uploads only files that changed since the last deploy.
       # It never touches files on the server that this repo didn't put there
       # (no clean-slate, no mirror). The action keeps a small
