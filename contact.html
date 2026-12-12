@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book Crag Sow · Contact</title>
+<meta name="description" content="Booking enquiries for Crag Sow, house and tech house DJ from Appleby, Cumbria. Clubs, festivals, private events, radio and press.">
+<link rel="canonical" href="https://cragsow.com/contact">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Crag Sow">
+<meta property="og:url" content="https://cragsow.com/contact">
+<meta property="og:title" content="Book Crag Sow">
+<meta property="og:description" content="Booking enquiries for club nights, festivals, private events, radio and press.">
+<meta property="og:image" content="https://cragsow.com/img/share/share-contact.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crag Sow logo over a live photo from Kendal Calling">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Book Crag Sow">
+<meta name="twitter:description" content="Booking enquiries for club nights, festivals, private events, radio and press.">
+<meta name="twitter:image" content="https://cragsow.com/img/share/share-contact.jpg">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<nav aria-label="Site">
+  <a href="index.html"><img src="img/logo-white.png" alt="Crag Sow home"></a>
+  <div class="links" id="nl">
+    <a href="index.html#glance">About</a><a href="index.html#music">Listen</a><a href="index.html#radio">Sow Radio</a><a href="index.html#bio">Bio</a><a href="index.html#photos">Press</a><a href="index.html#rider">Rider</a>
+  </div>
+  <a class="btn solid" href="contact.html">Book</a>
+  <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nl"><span></span></button>
+</nav>
+
+<main class="cwrap">
+  <section class="cside">
+    <h1>Book Crag Sow</h1>
+    <p>Bookings and management: Linsey Sowerby</p>
+    <a class="mail" href="mailto:bookings@cragsow.com">bookings@cragsow.com</a>
+    <p style="margin-top:14px">Club nights, festivals, private events, radio guest mixes and press. Send the details and you'll hear back within 48 hours.</p>
+    <div class="soc">
+      <a href="https://www.instagram.com/cragsow">Instagram <span>@cragsow</span></a>
+      <a href="https://soundcloud.com/crag-sow">SoundCloud <span>crag-sow</span></a>
+      <a href="https://mixcloud.com/crag-sow">Mixcloud <span>crag-sow</span></a>
+      <a href="https://www.youtube.com/@cragsow">YouTube <span>@cragsow</span></a>
+      <a href="https://www.tiktok.com/@cragsow">TikTok <span>@cragsow</span></a>
+      <a href="https://threads.com/@cragsow">Threads <span>@cragsow</span></a>
+      <a href="https://www.facebook.com/CragSow">Facebook <span>CragSow</span></a>
+    </div>
+  </section>
+  <section class="cform">
+    <h2>Booking enquiry</h2>
+    <p class="note" style="margin-bottom:22px">Fields marked <span style="color:var(--pink)">*</span> are required.</p>
+    <form id="enq" action="send.php" method="post" novalidate>
+      <div class="f"><label for="name">Your name <i>*</i></label><input id="name" name="name" autocomplete="name" required maxlength="100"></div>
+      <div class="f"><label for="email">Email <i>*</i></label><input id="email" name="email" type="email" autocomplete="email" required maxlength="150"></div>
+      <div class="f"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div>
+      <div class="f"><label for="org">Promoter or venue <i>*</i></label><input id="org" name="org" autocomplete="organization" required maxlength="150"></div>
+      <div class="f"><label for="type">Type of enquiry <i>*</i></label>
+        <select id="type" name="type" required>
+          <option value="">Choose one</option>
+          <option>Club night</option><option>Festival</option><option>Private or corporate event</option><option>Radio or guest mix</option><option>Press or interview</option><option>Other</option>
+        </select></div>
+      <div class="f"><label for="date">Event date</label><input id="date" name="date" type="date"></div>
+      <div class="f"><label for="town">Town or city</label><input id="town" name="town" maxlength="100"></div>
+      <div class="f"><label for="slot">Set time and length</label><input id="slot" name="slot" placeholder="e.g. 11pm to 1am, 2 hours" maxlength="100"></div>
+      <div class="f"><label for="crowd">Expected crowd</label>
+        <select id="crowd" name="crowd"><option value="">Choose one</option><option>Under 200</option><option>200 to 500</option><option>500 to 1,000</option><option>1,000 to 5,000</option><option>5,000+</option></select></div>
+      <div class="f"><label for="budget">Fee or budget</label>
+        <select id="budget" name="budget"><option value="">Choose one</option><option>Under £250</option><option>£250 to £500</option><option>£500 to £1,000</option><option>£1,000+</option><option>Prefer to discuss</option></select></div>
+      <div class="f w"><label for="message">Tell us about the event <i>*</i></label><textarea id="message" name="message" required maxlength="5000"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+      <input type="hidden" name="t" id="t" value="">
+      <label class="chk"><input type="checkbox" id="consent" name="consent" value="yes" required><span>I agree to Crag Sow using these details to reply to my enquiry, as set out in the <a href="privacy-policy.html">privacy policy</a>. <i style="color:var(--pink);font-style:normal">*</i></span></label>
+      <p class="msg ok" id="ok" role="status" hidden>Thanks, your enquiry is in. Linsey will be in touch within 48 hours, and a copy is on its way to your inbox.</p>
+      <p class="msg err" id="err" role="alert" hidden></p>
+      <div class="send"><button class="btn solid" type="submit" id="go">Send enquiry</button><span class="note">Or email <a href="mailto:bookings@cragsow.com">bookings@cragsow.com</a></span></div>
+    </form>
+  </section>
+</main>
+<footer class="foot"><span>© <span id="yr">2026</span> Crag Sow</span><a href="index.html">Home</a><a href="contact.html">Booking enquiry</a><a href="privacy-policy.html">Privacy policy</a></footer>
+<script>
+{
+  const f=document.getElementById('enq'),ok=document.getElementById('ok'),err=document.getElementById('err'),go=document.getElementById('go');
+  document.getElementById('t').value=Date.now();
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  if(new URLSearchParams(location.search).get('sent')==='1'){ok.hidden=false;}
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();err.hidden=true;ok.hidden=true;
+    const bad=[...f.querySelectorAll('[required]')].find(x=>x.type==='checkbox'?!x.checked:!x.value.trim()||(x.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(x.value)));
+    if(bad){err.textContent=bad.type==='checkbox'?'Please tick the box to agree to the privacy policy.':'Please fill in "'+bad.labels[0].textContent.replace('*','').trim()+'".';err.hidden=false;bad.focus();return}
+    go.disabled=true;go.textContent='Sending…';
+    try{
+      const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}});
+      const j=await r.json();
+      if(!r.ok||!j.ok)throw new Error(j.error||'');
+      f.querySelectorAll('input:not([type=hidden]):not([type=checkbox]),select,textarea').forEach(x=>x.value='');f.querySelector('#consent').checked=false;
+      ok.hidden=false;ok.scrollIntoView({block:'center'});
+    }catch(x){err.textContent=(x.message||"Sorry, that didn't send.")+' Please email bookings@cragsow.com instead.';err.hidden=false}
+    go.disabled=false;go.textContent='Send enquiry';
+  });
+}
+</script>
+<script>{const n=document.querySelector("nav"),b=n.querySelector(".menu");b.addEventListener("click",()=>{const o=n.classList.toggle("open");b.setAttribute("aria-expanded",o)});n.querySelectorAll(".links a").forEach(a=>a.addEventListener("click",()=>{n.classList.remove("open");b.setAttribute("aria-expanded","false")}))}</script>
+</body>
+</html>
