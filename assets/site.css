@@ -87,6 +87,8 @@ nav.open .menu span::after{transform:translateY(-7px) rotate(-45deg)}
 .art .disc{width:62%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#111 0 2px,#1d1d1d 2px 4px);display:grid;place-items:center;animation:spin 7.2s linear infinite}
 .art .disc i{width:34%;aspect-ratio:1;border-radius:50%;background:var(--pink);display:block}
 .art .disc.beige i{background:#E2DACE}
+.art .disc.smile i{width:40%;background:none}
+.art .disc.smile i svg{width:100%;height:100%;display:block}
 .art .lt{position:absolute;left:16px;top:14px;color:#111;font-weight:900;font-size:15px}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.art .disc{animation:none}html{scroll-behavior:auto}}
