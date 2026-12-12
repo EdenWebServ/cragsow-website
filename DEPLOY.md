@@ -10,11 +10,11 @@ To redeploy by hand: Actions tab > Deploy to cragsow.com > Run workflow.
 
 Secrets (required):
 - `FTP_SERVER`: e.g. `ftp.cragsow.com` (cPanel > FTP Accounts > Configure FTP Client)
-- `FTP_USERNAME`: the cPanel FTP username
-- `FTP_PASSWORD`: its password
+- `FTP_USERNAME`: `deploy@cragsow.com` (a cPanel FTP account whose directory is public_html)
+- `FTP_PASSWORD`: that FTP account's password
 
 Variables (optional, only if the defaults don't work):
-- `FTP_SERVER_DIR`: default `public_html/`. If the FTP account's home is already public_html, set it to `./`
+- `FTP_SERVER_DIR`: default `./` (the deploy FTP account deploy@cragsow.com opens straight in public_html). If you switch to the main cPanel account, set it to `public_html/`
 - `FTP_PROTOCOL`: default `ftps` (encrypted). Set to `ftp` only if FTPS fails.
 - `FTP_PORT`: default `21`.
 
