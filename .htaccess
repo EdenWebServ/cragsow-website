@@ -13,6 +13,15 @@ RewriteRule ^ https://cragsow.com%{REQUEST_URI} [L,R=301]
 RewriteRule ^contact/?$ contact.html [L]
 RewriteRule ^privacy-policy/?$ privacy-policy.html [L]
 RewriteRule ^links/?$ links.html [L]
+
+# Short bio links: each social profile gets its own, so GoatCounter shows where visitors came from
+RewriteRule ^(ig|insta|instagram)/?$ /links?ref=ig [L,R=302]
+RewriteRule ^(tiktok|tt)/?$ /links?ref=tiktok [L,R=302]
+RewriteRule ^(fb|facebook)/?$ /links?ref=fb [L,R=302]
+RewriteRule ^threads/?$ /links?ref=threads [L,R=302]
+RewriteRule ^(yt|youtube)/?$ /links?ref=yt [L,R=302]
+RewriteRule ^(sc|soundcloud)/?$ /links?ref=soundcloud [L,R=302]
+RewriteRule ^(mc|mixcloud)/?$ /links?ref=mixcloud [L,R=302]
 RewriteRule ^epk/?$ / [L,R=301]
 
 # Old WordPress pages go to the right place
